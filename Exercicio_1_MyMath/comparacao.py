@@ -74,73 +74,73 @@ def testar_cosseno():
 def testar_tangente():
     """Compara a tangente calculada pela MyMath com math.tan()."""
 
-valores_x = [1, 5]
-valores_n = [3, 5, 10, 15]
+    valores_x = [1, 5]
+    valores_n = [3, 5, 10, 15]
 
-for x in valores_x:
-    print(f"\nTANGENTE — x = {x} radianos")
-    print("N | MyMath | math.tan | Erro absoluto")
-    print("-" * 60)
+    for x in valores_x:
+        print(f"\nTANGENTE — x = {x} radianos")
+        print("N | MyMath | math.tan | Erro absoluto")
+        print("-" * 60)
 
-    for n in valores_n:
-        resultado_mymath = MyMath.tangente(x, n)
-        resultado_math = math.tan(x)
+        for n in valores_n:
+            resultado_mymath = MyMath.tangente(x, n)
+            resultado_math = math.tan(x)
 
-        erro = abs(resultado_mymath - resultado_math)
+            erro = abs(resultado_mymath - resultado_math)
 
-        print(
-            f"{n:2d} | "
-            f"{resultado_mymath:.10f} | "
-            f"{resultado_math:.10f} | "
-            f"{erro:.3e}"
-        )
+            print(
+                f"{n:2d} | "
+                f"{resultado_mymath:.10f} | "
+                f"{resultado_math:.10f} | "
+                f"{erro:.3e}"
+            )
 
 def testar_cotangente():
     """Compara a cotangente da MyMath com a biblioteca math."""
 
     valores_x = [1, 5]
     valores_n = [3, 5, 10, 15]
-for x in valores_x:
-    print(f"\nCOTANGENTE — x = {x} radianos")
-    print("N | MyMath | math | Erro absoluto")
-    print("-" * 60)
+    for x in valores_x:
+        print(f"\nCOTANGENTE — x = {x} radianos")
+        print("N | MyMath | math | Erro absoluto")
+        print("-" * 60)
 
-    for n in valores_n:
-        resultado_mymath = MyMath.cotangente(x, n)
-        resultado_math = math.cos(x) / math.sin(x)
+        for n in valores_n:
+            resultado_mymath = MyMath.cotangente(x, n)
+            resultado_math = math.cos(x) / math.sin(x)
 
-        erro = abs(resultado_mymath - resultado_math)
+            erro = abs(resultado_mymath - resultado_math)
 
-        print(
-            f"{n:2d} | "
-            f"{resultado_mymath:.10f} | "
-            f"{resultado_math:.10f} | "
-            f"{erro:.3e}"
-        )
+            print(
+                f"{n:2d} | "
+                f"{resultado_mymath:.10f} | "
+                f"{resultado_math:.10f} | "
+                f"{erro:.3e}"
+            )
 
 def testar_exponencial():
     """Compara a exponencial da MyMath com math.exp()."""
 
     valores_x = [1, 5, -1]
     valores_n = [3, 5, 10, 15, 25]
-    
+
     for x in valores_x:
-     print(f"\nEXPONENCIAL — x = {x}")
-     print("N | MyMath | math.exp | Erro absoluto")
-     print("-" * 60)
+         print(f"\nEXPONENCIAL — x = {x}")
+         print("N | MyMath | math.exp | Erro absoluto")
+         print("-" * 60)
 
-     for n in valores_n:
-        resultado_mymath = MyMath.exponencial(x, n)
-        resultado_math = math.exp(x)
+         for n in valores_n:
+            resultado_mymath = MyMath.exponencial(x, n)
+            resultado_math = math.exp(x)
 
-        erro = abs(resultado_mymath - resultado_math)
+            erro = abs(resultado_mymath - resultado_math)
 
-        print(
-            f"{n:2d} | "
-            f"{resultado_mymath:.10f} | "
-            f"{resultado_math:.10f} | "
-            f"{erro:.3e}"
-        )
+            print(
+                f"{n:2d} | "
+                f"{resultado_mymath:.10f} | "
+                f"{resultado_math:.10f} | "
+                f"{erro:.3e}"
+            )
 
 
 
