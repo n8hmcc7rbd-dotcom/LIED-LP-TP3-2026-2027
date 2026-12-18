@@ -67,37 +67,7 @@ def selecionar_sessao(sala):
 
         print("Horário inválido. Tente novamente.")
 
-# Permite selecionar uma sala existente.
-def selecionar_sala(salas):
-
-    while True:
-        numero = input("Introduza o número da sala (1-5): ")
-
-        if numero not in ("1", "2", "3", "4", "5"):
-            print("Sala inválida. Tente novamente.")
-            continue
-
-        numero = int(numero)
-
-        return numero
-
-# Permite selecionar uma das três sessões.
-def selecionar_sessao(sala):
-
-    print("\nHorários disponíveis:")
-
-    for horario in sala["sessoes"]:
-        print(horario)
-
-    while True:
-        horario = input("Introduza o horário (ex: 15h00): ")
-
-        if horario in sala["sessoes"]:
-            return horario
-
-        print("Horário inválido. Tente novamente.")
-
- # Apresenta os resultados estatísticos.
+# Apresenta os resultados estatísticos.
 def mostrar_estatisticas(resultados):
 
     ocupados, livres, percentagem, receita = resultados
